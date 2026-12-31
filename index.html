@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pressure On Spot — Mobile Detailing & Pressure Washing | Lee County, FL</title>
+  <meta name="description" content="Mobile auto detailing and pressure washing in Lee County, Florida by Jon Clark.">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-header-wrap">
+    <header class="site-header container">
+      <nav class="menu top-nav" data-ts-menu="Menu" aria-label="Main navigation">
+        <a href="#top" rel="home" class="brand" aria-current="page">Pressure On Spot</a>
+        <a href="#offerings">Services</a>
+        <a href="#contact" data-ts-keep class="nav-cta">Get a Quote</a>
+      </nav>
+    </header>
+  </div>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-location">Lee County, Florida · Mobile Detailing & Pressure Washing</p>
+        <h1 class="ts-title hero-title">Mobile detailing & pressure washing on the spot.</h1>
+        <p class="hero-lead">Convenient mobile auto detailing and exterior pressure washing across Fort Myers, Cape Coral, and Lee County—operated directly by Jon Clark.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">Request a Quote</a>
+          <a class="btn-ghost" href="#offerings">View Services</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>Lee County, FL</dt><dd>Fort Myers, Cape Coral & nearby</dd></div><div><dt>Mobile Service</dt><dd>Vehicles & driveways at home</dd></div><div><dt>Owner-Operated</dt><dd>Direct quotes from Jon Clark</dd></div>
+        </dl>
+      </div>
+      <div class="hero-media">
+        <div class="hero-main-photo">
+          <img src="assets/paint-correction.jpg" width="1248" height="832" alt="Mirror-gloss dark blue car hood" fetchpriority="high">
+        </div>
+        <div class="hero-sub-strip">
+          <img src="assets/full-detail.jpg" width="1248" height="832" alt="Freshly detailed sedan in bright daylight">
+          <img src="assets/steam-cleaning.jpg" width="1248" height="832" alt="Spotless freshly cleaned car cabin">
+        </div>
+      </div>
+    </div>
+  </section>
+  <main id="main">
+    <section class="section section-light" id="offerings" aria-labelledby="offerings-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="ts-title section-title" id="offerings-title">Services in Lee County</h2>
+          <p class="section-sub">Select a service below to build a quick quote email directly to Jon.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3 class="card-title">Mobile Auto Detailing</h3>
+            <p class="card-desc">Complete interior and exterior detailing right in your Lee County driveway.</p>
+            <ul class="check-list"><li>Foam wash, safe hand wash & bug removal</li><li>Full cabin vacuum, trim & glass</li><li>Clean matte tire dressing & UV protection</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Mobile Auto Detailing">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Deep Interior Reset</h3>
+            <p class="card-desc">Clears Florida beach sand, spills, and daily wear from seats and carpets.</p>
+            <ul class="check-list"><li>Thorough carpet & seat cleaning</li><li>Vents, cupholders & console detailed</li><li>Fresh, non-greasy OEM matte finish</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Deep Interior Reset">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Exterior Pressure Washing</h3>
+            <p class="card-desc">Restores driveways, lanais, sidewalks, and home exteriors in one visit.</p>
+            <ul class="check-list"><li>Removes dark algae, rust & mildew</li><li>Safe, even cleaning for concrete & pavers</li><li>Instant curb-appeal upgrade</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Exterior Pressure Washing">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Full Home + Vehicle Bundle</h3>
+            <p class="card-desc">Get your car detailed and your driveway washed in the same appointment.</p>
+            <ul class="check-list"><li>Saves time with one mobile visit</li><li>Quoted clearly upfront by Jon</li><li>Available across Lee County</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Home + Vehicle Bundle">Select for quote</button>
+          </article></div>
+      </div>
+    </section>
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container booking-layout">
+        <div>
+          <h2 class="ts-title section-title" id="contact-title">Get a quote from Jon</h2>
+          <p class="section-sub">Pick your service and add your vehicle or address details.</p>
+          <div class="builder-group">
+            <span class="builder-label">1. Choose option</span>
+            <div class="pill-row" role="group" aria-label="Choose option"><button type="button" class="opt-btn" data-choice="Mobile Auto Detailing" aria-pressed="true">Mobile Auto Detailing</button><button type="button" class="opt-btn" data-choice="Deep Interior Reset" aria-pressed="false">Deep Interior Reset</button><button type="button" class="opt-btn" data-choice="Exterior Pressure Washing" aria-pressed="false">Exterior Pressure Washing</button><button type="button" class="opt-btn" data-choice="Home + Vehicle Bundle" aria-pressed="false">Home + Vehicle Bundle</button></div>
+          </div>
+          <div class="builder-group">
+            <label class="builder-label" for="note-input">2. Vehicle / property details & city (optional)</label>
+            <input id="note-input" class="text-input" type="text" placeholder="e.g. SUV detail + driveway wash in Cape Coral" autocomplete="off">
+          </div>
+        </div>
+        <aside class="summary-card" aria-label="Ready message">
+          <h3 class="summary-heading">Ready to send</h3>
+          <p class="summary-preview" id="msg-preview"></p>
+          <div class="summary-actions">
+            <a id="email-link" class="btn-primary btn-full" href="mailto:pressureonspot@gmail.com">Email pressureonspot@gmail.com</a>
+          </div>
+          <p class="summary-note">Jon Clark · Lee County, FL · Email: <a href="mailto:pressureonspot@gmail.com">pressureonspot@gmail.com</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Pressure On Spot</strong> · Jon Clark · Lee County, Florida</p>
+      <p><a href="mailto:pressureonspot@gmail.com">pressureonspot@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
